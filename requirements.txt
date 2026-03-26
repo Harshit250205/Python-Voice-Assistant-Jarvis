@@ -1,0 +1,5 @@
+pyttsx3              # Text-to-speech library
+SpeechRecognition    # Speech recognition library
+pyjokes              # For jokes
+
+Note: webbrowser, datetime, os, time, and random are built-in Python modules...
